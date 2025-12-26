@@ -1,0 +1,41 @@
+# Build artifacts
+*.o
+*.so
+*.a
+udp_plus
+test_udp_plus
+benchmark_udp_plus
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Dashboard outputs
+*.png
+metrics.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Explanation documents
+*EXPLANATION*.md
+*ARCHITECTURE*.md
+*COMPLETE_EXPLANATION*.md
+*CONCEPTUAL_EXPLANATION*.md
+*.md
+
+
+
+
+
